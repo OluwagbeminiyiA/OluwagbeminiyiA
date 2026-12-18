@@ -14,7 +14,7 @@
 
 ## About Me
 
-I'm a **400-level Computer Science student** with a passion for building technology that solves real-world problems — particularly in **healthcare, IoT, and AI**. From winning hackathons to contributing to open-source projects, I'm driven by the belief that great software can change lives.
+I'm a **500-level Computer Science student** with a passion for building technology that solves real-world problems — particularly in **healthcare, IoT, and AI**. From winning hackathons to contributing to open-source projects, I'm driven by the belief that great software can change lives.
 
 - 🔭 Currently building **AI-powered healthcare platforms** and exploring **backend systems** with Java Spring Boot
 - 🌱 Expanding my skills in **Spring Boot**, **Django REST Framework**, and **AI/ML integration**
